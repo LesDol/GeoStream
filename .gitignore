@@ -1,0 +1,4 @@
+/geostream
+/geostream.exe
+*.db
+.env

@@ -1,0 +1,21 @@
+syntax = "proto3";
+package geostream;
+option go_package = "geostream/api";
+message Point {
+  string id = 1;
+  double lat = 2;
+  double lon = 3;
+  int64 time_ms = 4;
+  string kind = 5;
+  uint64 seq = 6;
+}
+message Filter {
+  string id = 1;
+  string kind = 2;
+  string bbox = 3;
+  uint64 after = 4;
+}
+service Stream {
+  rpc Publish(Point) returns (Point);
+  rpc Subscribe(Filter) returns (stream Point);
+}

@@ -1,0 +1,11 @@
+http: 127.0.0.1:8787
+grpc: 127.0.0.1:50051
+db: geostream.db
+demo: 0
+interval: 1000
+postgis: false
+# precision: 6
+# mqtt:
+#   broker: tcp://127.0.0.1:1883
+#   topic: geostream/points
+#   client: geostream-local
